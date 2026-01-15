@@ -1,0 +1,19 @@
+# Android Device Configuration
+PLATFORM_NAME: Android
+PLATFORM_VERSION: "15.0"  # Android 15 (API 36)
+DEVICE_NAME: emulator-5554  # This will be auto-assigned when emulator starts
+AUTOMATION_NAME: UiAutomator2
+
+# App Configuration
+APP_PACKAGE: com.example.avjindersinghsekhon.minimaltodo
+APP_ACTIVITY: com.example.avjindersinghsekhon.minimaltodo.Main.MainActivity
+APP_PATH: ${CURDIR}/../../../Minimal-Todo/app/build/outputs/apk/debug/app-debug.apk  # Path to your APK file
+
+# Appium Server Configuration
+APPIUM_SERVER: http://localhost:4723
+APPIUM_TIMEOUT: 30
+
+# Test Configuration
+IMPLICIT_WAIT: 10
+EXPLICIT_WAIT: 20
+SCREENSHOT_ON_FAILURE: True

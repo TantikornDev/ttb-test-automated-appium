@@ -1,0 +1,29 @@
+
+TODO_TITLE_1: "Buy groceries"
+TODO_DESC_1: "Milk, Bread, Eggs, Vegetables"
+
+TODO_TITLE_2: "Meeting with team"
+TODO_DESC_2: "Discuss quarterly project goals and milestones"
+
+TODO_TITLE_3: "Gym workout"
+TODO_DESC_3: "Cardio and strength training session"
+
+TODO_TITLE_4: "Read book"
+TODO_DESC_4: "Continue reading "Clean Code" chapter 5"
+
+TODO_TITLE_5: "Pay bills"
+TODO_DESC_5: "Electricity, water, and internet bills"
+
+EDIT_TODO_TITLE: "Updated task title"
+EDIT_TODO_DESC: "Updated task description with more details"
+
+LONG_TODO_TITLE: "This is a very long todo title that should test the maximum character limit of the title field and see how the application handles it"
+LONG_TODO_DESC: "This is a very long description that contains multiple sentences and should test how the application handles longer text content in the description field. It includes various details and information."
+
+EMPTY_STRING: ""
+
+TEST_DATE: "2026-12-31"
+TEST_TIME: "10:30 AM"
+
+THEME_LIGHT: "Light"
+THEME_DARK: "Dark"

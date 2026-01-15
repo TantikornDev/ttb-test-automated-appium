@@ -1,0 +1,10 @@
+about_locator:
+  ABOUT_TOOLBAR: com.avjindersinghsekhon.minimaltodo:id/toolbar
+  ABOUT_BACK_BUTTON: //android.widget.ImageButton[@content-desc="Navigate up"]
+
+  APP_VERSION: //*[contains(@text, 'Version')]
+  APP_NAME: //*[@text='Minimal']
+  DEVELOPER_INFO: //*[contains(@text, 'Avjinder')]
+
+  GITHUB_LINK: //*[contains(@text, 'GitHub')]
+  LICENSE_INFO: //*[contains(@text, 'License')]

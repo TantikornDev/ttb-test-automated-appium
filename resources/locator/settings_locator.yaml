@@ -1,0 +1,14 @@
+settings_locator:
+  SETTINGS_TOOLBAR: com.avjindersinghsekhon.minimaltodo:id/toolbar
+  SETTINGS_LIST: android:id/list
+
+  THEME_PREFERENCE: //*[@text='Theme']
+  THEME_DIALOG_TITLE: //*[@text='Choose theme']
+  THEME_LIGHT_OPTION: //*[@text='Light']
+  THEME_DARK_OPTION: //*[@text='Dark']
+  THEME_DIALOG_CANCEL: android:id/button2
+
+  NOTIFICATION_PREFERENCE: //*[contains(@text, 'Notification')]
+  NOTIFICATION_SWITCH: //android.widget.Switch
+
+  SETTINGS_BACK_BUTTON: //android.widget.ImageButton[@content-desc="Navigate up"]

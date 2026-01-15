@@ -1,0 +1,18 @@
+main_screen_locator:
+
+  MAIN_SCREEN_TITLE: com.avjindersinghsekhon.minimaltodo:id/toolbar
+  FAB_ADD_TODO: com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB
+  RECYCLER_VIEW_TODO_LIST: com.avjindersinghsekhon.minimaltodo:id/toDoRecyclerView
+  EMPTY_VIEW: com.avjindersinghsekhon.minimaltodo:id/myEmptyViewImage
+
+  MENU_BUTTON: //android.widget.ImageButton[@content-desc="More options"]
+  MENU_SETTINGS: //*[@text='Settings']
+  MENU_ABOUT: //*[@text='About']
+
+  TODO_ITEM_CARD: com.avjindersinghsekhon.minimaltodo:id/toDoListItemLinearLayout
+  TODO_ITEM_TEXT: com.avjindersinghsekhon.minimaltodo:id/toDoListItemTextview
+  TODO_ITEM_COLOR_VIEW: com.avjindersinghsekhon.minimaltodo:id/toDoColorView
+  TODO_ITEM_DATE: com.avjindersinghsekhon.minimaltodo:id/toDoListItemTimeTextView
+
+  SNACKBAR_TEXT: com.avjindersinghsekhon.minimaltodo:id/snackbar_text
+  SNACKBAR_UNDO_BUTTON: com.avjindersinghsekhon.minimaltodo:id/snackbar_action

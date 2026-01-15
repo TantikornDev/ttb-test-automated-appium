@@ -1,0 +1,26 @@
+add_todo_locator:
+  TODO_TOOLBAR: com.avjindersinghsekhon.minimaltodo:id/toolbar
+  BACK_BUTTON: //android.widget.ImageButton[@content-desc="Navigate up"]
+  SAVE_BUTTON: com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton
+
+  TODO_TITLE_INPUT: com.avjindersinghsekhon.minimaltodo:id/userToDoEditText
+  TODO_DESCRIPTION_INPUT: com.avjindersinghsekhon.minimaltodo:id/userToDoDescriptionEditText
+
+  REMINDER_SWITCH: com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat
+  DATE_BUTTON: com.avjindersinghsekhon.minimaltodo:id/newToDo Date
+  TIME_BUTTON: com.avjindersinghsekhon.minimaltodo:id/newToDoTime
+  DATE_TEXT_VIEW: com.avjindersinghsekhon.minimaltodo:id/newToDoDateTextView
+  TIME_TEXT_VIEW: com.avjindersinghsekhon.minimaltodo:id/newToDoTimeTextView
+
+  COLOR_PICKER: com.avjindersinghsekhon.minimaltodo:id/toDoColorChipView
+  COLOR_ITEM: com.avjindersinghsekhon.minimaltodo:id/color_picker_swatch
+
+  DATE_PICKER_HEADER: android:id/date_picker_header
+  DATE_PICKER_OK: android:id/button1
+  DATE_PICKER_CANCEL: android:id/button2
+
+  TIME_PICKER: android:id/timePicker
+  TIME_PICKER_OK: android:id/button1
+  TIME_PICKER_CANCEL: android:id/button2
+
+  DELETE_MENU_ITEM: //*[@text='Delete']

@@ -1,0 +1,10 @@
+
+*.pyc
+Python/
+resources/chrome-for-testing/
+*.html
+*.xml
+*.png
+*.pdf
+*.zip
+*results
